@@ -1,0 +1,95 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    background-color: skyblue;
+}
+
+h1{
+    margin:30px;
+    padding: 0cap;
+    text-align: center;
+    color: orangered;
+}
+
+h2{
+    padding-left: 0%;
+    color: rgb(1, 90, 1);
+}
+
+.hp{
+    padding: 0px;
+    margin: 50px;
+}
+
+.content{
+   
+    padding: 30px 0px 30px 0px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    
+    
+    gap:100px ;
+}
+
+.info1{
+    margin: 0%;
+    padding-right: 0px;
+    align-self: baseline;
+    align-content: center;
+    height: 300px;
+    width:400px;
+   
+}
+
+.info2{
+    
+    padding-left: 0px;
+    align-self: baseline;
+    align-content: center;
+    height: 300px;
+    width:400px;
+}
+.pic{
+    border: 2px solid black;
+    background-position: cover;
+    background-attachment: fixed;
+    border-radius: 20px;
+    align-self: center;
+    box-shadow: 0px 3px 20px black
+}
+
+img{
+    border-radius: 20px;
+    height:300px;
+    width:300px;
+    
+}
+
+.btn{
+    margin: 10px;
+     display: flex;
+     justify-content: center;
+    
+}
+
+button{
+   
+    height:50px;
+    width:250px;
+    font-size: 24px;
+    font-weight: bolder;
+    border-radius: 10px;
+    background-color: skyblue;
+    border-width: 1mm;
+     box-shadow: 0px 3px 20px black;
+}
+
+button:hover{
+    box-shadow: 0px 15px 30px red;
+}
+
